@@ -1,0 +1,12 @@
+$TTL 86400
+@   IN  SOA  directorio.fis.epn.edu.ec. admin.fis.epn.edu.ec. ( 1 3600 1800 604800 86400 )
+@   IN  NS   directorio.fis.epn.edu.ec.
+@   IN  A    192.168.1.2
+directorio  IN  A    192.168.1.2
+kerberos    IN  A    192.168.1.2
+ldap        IN  A    192.168.1.2
+ntp         IN  A    192.168.1.2
+_kerberos._tcp      IN SRV 0 0 88  directorio.fis.epn.edu.ec.
+_kerberos._udp      IN SRV 0 0 88  directorio.fis.epn.edu.ec.
+_ldap._tcp          IN SRV 0 0 389 directorio.fis.epn.edu.ec.
+_kerberos           IN TXT "FIS.EPN.EDU.EC"

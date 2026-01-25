@@ -1,0 +1,47 @@
+# Estructura inicial del directorio LDAP
+
+dn: dc=fis,dc=epn,dc=edu,dc=ec
+objectClass: dcObject
+objectClass: organization
+o: FIS-EPN
+dc: fis
+
+dn: ou=usuarios,dc=fis,dc=epn,dc=edu,dc=ec
+objectClass: organizationalUnit
+ou: usuarios
+
+dn: ou=grupos,dc=fis,dc=epn,dc=edu,dc=ec
+objectClass: organizationalUnit
+ou: grupos
+
+dn: cn=estudiantes,ou=grupos,dc=fis,dc=epn,dc=edu,dc=ec
+objectClass: posixGroup
+cn: estudiantes
+gidNumber: 10001
+
+dn: cn=docentes,ou=grupos,dc=fis,dc=epn,dc=edu,dc=ec
+objectClass: posixGroup
+cn: docentes
+gidNumber: 10002
+
+dn: uid=labfis,ou=usuarios,dc=fis,dc=epn,dc=edu,dc=ec
+objectClass: inetOrgPerson
+objectClass: posixAccount
+uid: labfis
+cn: Laboratorio FIS
+sn: FIS
+mail: labfis@epn.edu.ec
+uidNumber: 2001
+gidNumber: 10001
+homeDirectory: /home/labfis
+
+dn: uid=docente.fis,ou=usuarios,dc=fis,dc=epn,dc=edu,dc=ec
+objectClass: inetOrgPerson
+objectClass: posixAccount
+uid: docente.fis
+cn: Docente FIS
+sn: Docente
+mail: docente.fis@epn.edu.ec
+uidNumber: 2002
+gidNumber: 10002
+homeDirectory: /home/docente.fis
